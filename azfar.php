@@ -5,9 +5,10 @@
 
 <?php
 $nama = 'azfar';
-$namaTerbalik = 'rafza';
-echo $nama;
-echo $namaTerbalik;
+
+// Reverse and display the reversed versions of $nama 
+echo $nama . "<br>";
+echo strrev($nama) . "<br>";
 ?>
 
 </body>
