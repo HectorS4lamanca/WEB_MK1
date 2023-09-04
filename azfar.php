@@ -1,13 +1,13 @@
-<!DOCTYPE  html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>Latihan 1<head>
+  <head>Latihan 1</head>
 <body>
 
 <?php
 $nama = 'azfar';
 $namaTerbalik = 'rafza';
-echo '$nama';
-echo '$namaTerbalik';
+echo $nama;
+echo $namaTerbalik;
 ?>
 
 </body>
