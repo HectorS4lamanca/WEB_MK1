@@ -1,5 +1,6 @@
 <!DOCTYPE  html>
 <html lang="en">
+  <head>Latihan 1<head>
 <body>
 
 <?php
